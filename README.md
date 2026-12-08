@@ -1,3 +1,16 @@
+> **Outdated repository.** The content here dates from version v23 and no longer
+> reflects how PrismPass works. Please do not reuse it.
+>
+> Current description of the login: Invention Disclosure v26 on Zenodo,
+> https://doi.org/10.5281/zenodo.20029291
+>
+> Note (December 2026): v26 uses Groth16 on BN254. The Ethereum Foundation now
+> advises treating BN254 as insecure. This is a prototype; do not use it for real
+> access control.
+>
+> An updated version will follow.
+
+
 # Prism Ecosystem — Protocol Specification
 
 **A privacy-native authentication and identity infrastructure**
